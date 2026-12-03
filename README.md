@@ -2,6 +2,16 @@
 
 [Proxy](https://useproxy.dev) gives AI agents live ads from the Meta Ad Library, Google Ads Transparency Center, LinkedIn Ad Library and TikTok's EU ad library. Use it for creative strategy, marketing engineering and competitor research. Read-only, no API keys, free tier of 20 credits a day.
 
+## What it does
+
+- **Ads by brand:** live ads from the Meta Ad Library (Facebook, Instagram), Google Ads Transparency Center (Search, Display, YouTube), LinkedIn Ad Library and TikTok's EU Ad Library.
+- **Ads by keyword:** search the whole Meta Ad Library by topic, filter to ads that have run 90+ days, and split UGC creator videos from polished brand videos.
+- **Creative analysis:** describe image ads, transcribe and break down video ads (hook, pacing, script, offer).
+- **Organic video:** trending TikTok and Instagram videos by keyword or hashtag, and any creator's recent posts.
+- **Competitors:** find competitors from a name, domain or market, and get a competitive brief.
+- **Tracking:** fetch a brand again later and see which ads are new and which stopped.
+- **Output:** an inline ad carousel, creative downloads (paid plans) and shareable ad pages.
+
 | Path | For |
 | --- | --- |
 | [`hermes/`](hermes) | Hermes Agent plugin (skill + MCP server) |
@@ -49,6 +59,12 @@ npx skills add proxy-intell/proxy-agent-plugins
 Works with Claude Code, Cursor, Codex and other Agent Skills clients. Add `--all` for every skill or `--skill <name>` for one. Skills run on Proxy: if it isn't connected yet, the skill tells you how (OAuth, no API key).
 
 [![skills.sh](https://skills.sh/b/proxy-intell/proxy-agent-plugins)](https://skills.sh/proxy-intell/proxy-agent-plugins)
+
+## Related
+
+- [Proxy MCP server](https://github.com/proxy-intell/proxy-mcp): every tool, pricing and FAQ
+- Other plugins: [Claude plugin](https://github.com/proxy-intell/claude-plugin) · [Cursor plugin](https://github.com/proxy-intell/cursor-plugin)
+- Self-hosted, open-source servers (bring your own keys): [Facebook Ads Library MCP](https://github.com/proxy-intell/facebook-ads-library-mcp) · [Google Ads Library MCP](https://github.com/proxy-intell/google-ads-library-mcp) · [LinkedIn Ads Library MCP](https://github.com/proxy-intell/linkedin-ads-library-mcp) · [TikTok Ads Library MCP](https://github.com/proxy-intell/tiktok-ads-library-mcp)
 
 ## For AI agents
 
