@@ -5,7 +5,7 @@ Creative strategy and marketing engineering on live ad data. Find the hooks, ang
 - **Meta:** a brand's live Facebook and Instagram ads, or keyword search across the Meta Ad Library.
 - **Google:** ads from the Google Ads Transparency Center, with creative variations and targeting.
 - **LinkedIn and TikTok:** LinkedIn Ad Library and TikTok's EU ad library.
-- **Analysis:** video ad transcripts, image breakdowns, competitor discovery, cross-platform briefs.
+- **Analysis:** image and video ad analysis on every plan; Deep Analysis (video transcripts, scene breakdowns, why an ad works) on paid plans and the trial. Plus competitor discovery and cross-platform briefs.
 
 Read-only. Proxy never touches your ad accounts.
 
@@ -37,13 +37,13 @@ On first use a browser window opens. Sign in with Google. No API keys.
 
 - "What ads is Notion running on Meta and Google right now?"
 - "Who are my competitors, and what are their best TikTok ads?"
-- "Transcribe the longest-running video ad from Gymshark."
+- "Break down the hook of the longest-running video ad from Gymshark."
 - "Brief 5 ad concepts from our competitors' longest-running hooks."
 - "Every Monday, show me new ads from these five brands." (Hermes cron)
 
 ## Pricing
 
-Free: 20 credits a day, no card. Lookups cost 0.5 credit, ad lists 1 per 10 results (minimum 1), video analysis 2. Paid plans: https://useproxy.dev/pricing
+Free: 20 credits a day, no card, with standard analysis. Pro adds Deep Analysis and ad downloads (7-day free trial). Lookups cost 0.5 credit, ad lists 1 per 10 results (minimum 1), video analysis 2 at either depth. Paid plans: https://useproxy.dev/pricing
 
 ## Disclosures
 
