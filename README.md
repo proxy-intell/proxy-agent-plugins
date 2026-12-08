@@ -6,7 +6,7 @@
 
 - **Ads by brand:** live ads from the Meta Ad Library (Facebook, Instagram), Google Ads Transparency Center (Search, Display, YouTube), LinkedIn Ad Library and TikTok's EU Ad Library.
 - **Ads by keyword:** search the whole Meta Ad Library by topic, filter to ads that have run 90+ days, and split UGC creator videos from polished brand videos.
-- **Creative analysis:** describe image ads, transcribe and break down video ads (hook, pacing, script, offer).
+- **Creative analysis:** image and video ad analysis (hook, main message, verdict) on every plan; Deep Analysis adds video transcripts, scene breakdowns and why an ad works on paid plans.
 - **Organic video:** trending TikTok and Instagram videos by keyword or hashtag, and any creator's recent posts.
 - **Competitors:** find competitors from a name, domain or market, and get a competitive brief.
 - **Tracking:** fetch a brand again later and see which ads are new and which stopped.
